@@ -11,7 +11,7 @@
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <!-- SHONE directory: the sign-in from SHONE, SHONE permissions, the access check and — since 5.33 — the SHONE Project Master's projects (shown here, one way). This dashboard keeps its OWN projects and people; nothing made here reaches SHONE. Does nothing when SHONE is unreachable. -->
-<script src="https://shone-core-dev.web.app/shone-directory.js?v=25"></script>
+<script src="https://shone-core-dev.web.app/shone-directory.js?v=26"></script>
 <style>
   :root{
     --teal:#17A385;         /* primary brand */
@@ -241,7 +241,7 @@
    Excel backup download · Departments with page & column
    permissions · Dropdown master page · Excel tab order
    ========================================================= */
-const APP_VERSION = '5.33';
+const APP_VERSION = '5.34';
 const LOGO_B64 = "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";
 
 /* =========================================================
@@ -923,10 +923,14 @@ function allProjectsCompute(){
      exists here keeps this dashboard's own record (no master value replaces it). Nothing from SHONE is written into ts2_projects —
      only when someone sets this dashboard's own fields (department, project manager …) for a SHONE project is a record stored here, as
      in 5.24–5.29. People are unchanged: this dashboard's own Employee Master only (v5.30). */
-  const local = DB.projects; const d = SD(); if(!d || !Array.isArray(d.projects) || !d.projects.length) return local;
+  let local = DB.projects; const d = SD(); if(!d || !Array.isArray(d.projects) || !d.projects.length) return local;
+  /* SHONE v0.64.0 (the Director, 30-Nov-2026: Project Master -> "Close Project" per module): a project CLOSED in the Production Timesheet from
+     the Project Master (shone-directory.js v0.26 closedHere) is Closed here - out of the Open projects (no new booking), every row kept. This
+     dashboard's stored record is untouched (masterLock: a save keeps its stored Open / Closed); Reopen in the Project Master takes it back. */
+  if(typeof d.projectByNumber === 'function') local = local.map(p=>{ const mp = d.projectByNumber(p.code); return mp && mp.closedHere ? { ...p, status: 'Closed', closedHere: mp.closedHere, masterLock: { ...(p.masterLock||{}), status: true } } : p; });
   const have = new Set(local.map(p=>shoneKey(p.code)));
   const extra = d.projects.filter(p=>p.projectNumber && !have.has(shoneKey(p.projectNumber))).map(p=>({ code: p.projectNumber, name: p.projectName||'', desc: p.client ? 'Client: '+p.client : '',
-    start: p.poDate||null, end: p.deliveryDate||null, status: p.isActive===false ? 'Closed' : 'Open', departmentId: null, managerId: null, allowedDepts: [], fromShone: true }));
+    start: p.poDate||null, end: p.deliveryDate||null, status: p.isActive===false ? 'Closed' : 'Open', departmentId: null, managerId: null, allowedDepts: [], fromShone: true, ...(p.closedHere ? { closedHere: p.closedHere } : {}) }));
   return extra.length ? local.concat(extra) : local;
 }
 /* PEOPLE = this dashboard's own Employee Master (ts2_employees). v5.30: no SHONE User Master person is listed, no SHONE identity replaces its own. */
@@ -1343,6 +1347,207 @@ async function logout(){
   renderLogin();
 }
 
+/* ---------- v5.34 (the Director, 12-Dec-2026): the Admin's profile menu - CHANGE PASSWORD ----------
+   "Add a Change Password option for Admin users inside Production Timesheet ... in the Admin's profile menu ... Current Password, New
+   Password, Confirm New Password ... the shared SHONE authentication ... both modules must use the same password."
+   SHONE and this dashboard keep two login lists; SHONE's service ptChangePassword puts the SAME new password into both, as one step:
+     1. here: the three boxes are checked (SHONE's rules - 10 to 64 characters, no space at the start or the end, not the current password -
+        and the two new entries the same); nothing is sent before that;
+     2. the CURRENT password is checked against SHONE: a SHONE sign-in of its own in this page (kept in memory only, never stored);
+     3. SHONE's service checks it all again (Admin of this dashboard, same e-mail, SHONE's rules) and changes SHONE's password, then this
+        dashboard's; if this dashboard refuses, SHONE's goes back - the current password stays valid in both. The success message comes only
+        after both are changed;
+     4. this window signs in again with the new password (the other sessions of both logins are signed out by the change) and checks at once:
+        the new password opens SHONE and this dashboard, the old one is refused by both, SHONE's single sign-on still opens this dashboard.
+   Only for an Admin (role "admin") - the option, and SHONE's service checks it too. The passwords are never stored or logged anywhere. */
+const PW_RULE_TEXT = '10 to 64 characters, no space at the start or the end, not the same as the current password.';
+function canChangePw(){ return !!(SESSION && SESSION.role==='admin' && FB_MODE); }
+function cpEsc(v){ return String(v==null?'':v).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function pfMenu(){ return document.getElementById('pfMenu'); }
+function pfClose(){ const m = pfMenu(); if(m){ m.hidden = true; const b = document.getElementById('pfBtn'); if(b) b.setAttribute('aria-expanded','false'); } }
+function pfToggle(ev){
+  if(ev) ev.stopPropagation();
+  const m = pfMenu(); if(!m) return;
+  const open = m.hidden; m.hidden = !open;
+  const b = document.getElementById('pfBtn'); if(b) b.setAttribute('aria-expanded', open?'true':'false');
+  if(open){
+    m.style.left = ''; m.style.right = '';   // kept on the screen: a narrow screen puts the name at the left - the menu then opens to the right
+    const r = m.getBoundingClientRect(); if(r.left < 8){ m.style.right = 'auto'; m.style.left = '0'; }
+    const f = m.querySelector('button'); if(f) f.focus();
+  }
+}
+document.addEventListener('click', e=>{ const m = pfMenu(); if(m && !m.hidden && !e.target.closest('.pf-wrap')) pfClose(); });
+document.addEventListener('keydown', e=>{ if(e.key==='Escape'){ const m = pfMenu(); if(m && !m.hidden){ pfClose(); const b = document.getElementById('pfBtn'); if(b) b.focus(); } } });
+// the problem with the three boxes, or '' (SHONE's rules - the same text and checks as SHONE's service)
+function cpProblem(cur, n1, n2){
+  if(!cur) return 'Type your current password.';
+  if(!n1) return 'Type the new password.';
+  if(n1.length<10 || n1.length>64) return 'The new password must be 10 to 64 characters.';
+  if(/^\s|\s$/.test(n1)) return 'The new password must not start or end with a space.';
+  if(n1===cur) return 'The new password must be different from the current password.';
+  if(n2!==n1) return 'The new password and its confirmation are not the same.';
+  return '';
+}
+function openChangePassword(){
+  if(!canChangePw()){ toast('Only an Admin can change the password here', true); return; }
+  document.getElementById('modalRoot')?.remove();
+  const email = String((firebase.auth().currentUser && firebase.auth().currentUser.email) || SESSION.email || '').toLowerCase();
+  const div = document.createElement('div'); div.id='modalRoot';
+  div.innerHTML = `<div class="modal-bg" id="cpBg">
+    <div class="modal cp-modal" role="dialog" aria-modal="true" aria-labelledby="cpTitle">
+      <h3 id="cpTitle">🔑 Change password</h3>
+      <div class="cp-who">One password for <b>SHONE</b> and the <b>Production Timesheet</b> · <span>${cpEsc(email)}</span></div>
+      <form id="cpForm" autocomplete="off" novalidate>
+        <div class="field"><label for="cp_cur">Current Password</label><input id="cp_cur" type="password" autocomplete="current-password" maxlength="128" spellcheck="false"></div>
+        <div class="field"><label for="cp_new1">New Password</label><input id="cp_new1" type="password" autocomplete="new-password" maxlength="64" spellcheck="false" aria-describedby="cpRule"></div>
+        <div class="field"><label for="cp_new2">Confirm New Password</label><input id="cp_new2" type="password" autocomplete="new-password" maxlength="64" spellcheck="false"></div>
+        <div class="cp-rule" id="cpRule">${PW_RULE_TEXT}</div>
+        <div id="cpMsg" class="cp-msg" role="status" aria-live="polite"></div>
+        <ul id="cpChecks" class="cp-checks" hidden></ul>
+        <div class="modal-actions"><button type="button" class="btn btn-ghost" id="cpCancel">Cancel</button><button type="submit" class="btn btn-primary" id="cpSave">Change password</button></div>
+      </form>
+    </div></div>`;
+  document.body.appendChild(div);
+  const close = ()=>{ if(window.__cpBusy) return; document.getElementById('modalRoot')?.remove(); if(SESSION) renderApp(); };
+  document.getElementById('cpBg').addEventListener('click', e=>{ if(e.target.id==='cpBg') close(); });
+  document.getElementById('cpCancel').onclick = close;
+  document.getElementById('cpForm').onsubmit = e=>{ e.preventDefault(); cpSubmit(); };
+  setTimeout(()=>{ const i = document.getElementById('cp_cur'); if(i) i.focus(); }, 30);
+}
+function cpMsg(text, kind){ const m = document.getElementById('cpMsg'); if(!m) return; m.className = 'cp-msg' + (kind?' '+kind:''); m.textContent = text || ''; }
+function cpBusy(on, label){
+  window.__cpBusy = !!on;
+  ['cp_cur','cp_new1','cp_new2','cpCancel','cpSave'].forEach(id=>{ const el = document.getElementById(id); if(el) el.disabled = !!on; });
+  const b = document.getElementById('cpSave'); if(b) b.textContent = on ? (label||'Please wait…') : 'Change password';
+}
+function cpCheck(id, label, state, note){
+  const ul = document.getElementById('cpChecks'); if(!ul) return; ul.hidden = false;
+  let li = document.getElementById('cpck_'+id); if(!li){ li = document.createElement('li'); li.id = 'cpck_'+id; ul.appendChild(li); }
+  const icon = {wait:'⏳', ok:'✅', bad:'❌', skip:'➖'}[state] || '⏳';
+  li.className = 'cp-ck '+state; li.textContent = icon+' '+label+(note?' - '+note:'');
+}
+// a separate, in-memory sign-in (never stored in the browser): name = 'shone-pw' (SHONE) or 'pt-pw-check' (this dashboard)
+async function cpApp(name, cfg){
+  let a = null; try{ a = firebase.app(name); }catch(e){ a = null; }
+  if(!a || !a.options || a.options.projectId!==cfg.projectId) a = firebase.initializeApp(cfg, name);
+  try{ await a.auth().setPersistence(firebase.auth.Auth.Persistence.NONE); }catch(e){}
+  return a;
+}
+async function cpDrop(name){ try{ const a = firebase.app(name); try{ await a.auth().signOut(); }catch(e){} await a.delete(); }catch(e){} }
+const CP_REFUSED = ['auth/wrong-password','auth/invalid-credential','auth/invalid-login-credentials','auth/user-not-found','auth/invalid-password'];
+function cpSignInError(e, what){
+  const c = String((e && e.code) || '');
+  if(CP_REFUSED.includes(c)) return what==='current' ? 'The current password is not correct (it is checked against your SHONE login).' : 'refused';
+  if(c==='auth/too-many-requests') return 'Too many attempts just now - wait a few minutes and try again.';
+  if(c==='auth/network-request-failed') return 'No connection to SHONE - check the internet connection and try again.';
+  if(c==='auth/user-disabled') return 'Your SHONE login is switched off - ask the SHONE Admin.';
+  return 'SHONE refused the sign-in (' + String((e && e.message) || c || e) + ').';
+}
+// a SHONE service called with a SHONE sign-in (the same protocol as SHONE's own pages)
+async function cpCall(url, idToken, data){
+  let r, j = null;
+  try{ r = await fetch(url, { method:'POST', headers:{ 'Content-Type':'application/json', 'Authorization':'Bearer '+idToken }, body: JSON.stringify({ data }) }); }
+  catch(e){ const x = new Error('NO_ANSWER'); x.noAnswer = true; throw x; }
+  try{ j = await r.json(); }catch(e){}
+  if(j && j.error) { const x = new Error(String(j.error.message || j.error.status || 'refused')); x.status = j.error.status; throw x; }
+  if(!r.ok || !j) { const x = new Error('NO_ANSWER'); x.noAnswer = true; throw x; }
+  return j.result;
+}
+async function cpSubmit(){
+  if(window.__cpBusy) return;
+  const cur = document.getElementById('cp_cur').value, n1 = document.getElementById('cp_new1').value, n2 = document.getElementById('cp_new2').value;
+  const ul = document.getElementById('cpChecks'); if(ul){ ul.innerHTML = ''; ul.hidden = true; }
+  const prob = cpProblem(cur, n1, n2); if(prob){ cpMsg(prob + ' Nothing was changed.', 'err'); return; }
+  if(!canChangePw()){ cpMsg('Only an Admin can change the password here. Nothing was changed.', 'err'); return; }
+  const D = window.SHONE && window.SHONE.directory;
+  if(!D || typeof D.shoneConfig!=='function' || typeof D.functionUrl!=='function'){ cpMsg('SHONE cannot be reached from this page just now. Nothing was changed - try again later.', 'err'); return; }
+  const email = String((firebase.auth().currentUser && firebase.auth().currentUser.email) || '').toLowerCase();
+  if(!email){ cpMsg('You are not signed in any more - sign in again. Nothing was changed.', 'err'); return; }
+  const SHONE_CFG = D.shoneConfig();
+  cpBusy(true, 'Checking…'); cpMsg('Checking your current password with SHONE…', 'info');
+  let changed = false;
+  try{
+    const sApp = await cpApp('shone-pw', SHONE_CFG);
+    try{ await sApp.auth().signInWithEmailAndPassword(email, cur); }
+    catch(e){ throw new Error(cpSignInError(e, 'current') + ' Nothing was changed.'); }
+    cpBusy(true, 'Changing…'); cpMsg('Changing the password in SHONE and in the Production Timesheet…', 'info');
+    const shoneTok = await sApp.auth().currentUser.getIdToken(true);
+    const ptTok = await firebase.auth().currentUser.getIdToken(true);
+    try{ await cpCall(D.functionUrl('ptChangePassword'), shoneTok, { moduleIdToken: ptTok, currentPassword: cur, newPassword: n1, confirmPassword: n2 }); }
+    catch(e){
+      if(e.noAnswer) throw new Error('SHONE did not answer. The change may not have been made: try signing in to SHONE with the NEW password in a new window - if that is refused, your current password still works in both.');
+      throw e;
+    }
+    changed = true;
+  }catch(e){
+    await cpDrop('shone-pw');
+    cpBusy(false); cpMsg(String(e.message || e), 'err');
+    return;
+  }
+  /* both are changed - only now the success message */
+  ['cp_cur','cp_new1','cp_new2'].forEach(id=>{ const el = document.getElementById(id); if(el) el.value = ''; });
+  cpMsg('✅ Password changed. SHONE and the Production Timesheet now use the new password. Checking it now…', 'ok');
+  try{ await logActivity('PASSWORD_CHANGE', `${SESSION.name} changed the password (one password for SHONE and the Production Timesheet)`, {page:'Profile', recordId:SESSION.uid}); }catch(e){}
+  await cpVerify(email, cur, n1, SHONE_CFG, D);
+  window.__cpBusy = false;
+  const save = document.getElementById('cpSave'); if(save){ save.textContent = 'Done'; save.disabled = false; save.type = 'button'; save.onclick = ()=>{ document.getElementById('modalRoot')?.remove(); if(SESSION) renderApp(); }; }
+  const cancel = document.getElementById('cpCancel'); if(cancel) cancel.hidden = true;
+  ['cp_cur','cp_new1','cp_new2'].forEach(id=>{ const el = document.getElementById(id); if(el) el.disabled = true; });
+  return changed;
+}
+// right after the change: this window signs in again with the new password, and the five checks the Director asked for run at once
+async function cpVerify(email, oldPw, newPw, SHONE_CFG, D){
+  const wait = ms => new Promise(r=>setTimeout(r, ms));
+  await wait(1500);   // the change signs out the other sessions as of this second - a sign-in after it is a new session
+  // 0. inside SHONE (this page's SHONE copy): the SHONE window around it renews its own sign-in with the new password - it stays signed in
+  try{
+    const P = window.parent;
+    if(P && P!==window && P.location.origin===location.origin && P.firebase && typeof P.firebase.auth==='function'){
+      const pu = P.firebase.auth().currentUser;
+      if(pu && String(pu.email||'').toLowerCase()===email){
+        try{ await pu.reauthenticateWithCredential(P.firebase.auth.EmailAuthProvider.credential(email, newPw)); cpCheck('sh_win', 'The SHONE window around this page stays signed in', 'ok'); }
+        catch(e){ cpCheck('sh_win', 'The SHONE window around this page stays signed in', 'skip', 'SHONE will ask you to sign in again - use the new password'); }
+      }
+    }
+  }catch(e){ /* not inside SHONE (another site around this page, or none) */ }
+  // 1. this dashboard, the new password (this window stays signed in with it)
+  cpCheck('pt_new', 'Production Timesheet accepts the new password', 'wait');
+  try{ await firebase.auth().signInWithEmailAndPassword(email, newPw); cpCheck('pt_new', 'Production Timesheet accepts the new password', 'ok'); }
+  catch(e){ cpCheck('pt_new', 'Production Timesheet accepts the new password', 'bad', cpSignInError(e)); }
+  // 2. SHONE, the new password
+  const sApp = await cpApp('shone-pw', SHONE_CFG); let shoneIn = false;
+  cpCheck('sh_new', 'SHONE accepts the new password', 'wait');
+  try{ try{ await sApp.auth().signOut(); }catch(e){} await sApp.auth().signInWithEmailAndPassword(email, newPw); shoneIn = true; cpCheck('sh_new', 'SHONE accepts the new password', 'ok'); }
+  catch(e){ cpCheck('sh_new', 'SHONE accepts the new password', 'bad', cpSignInError(e)); }
+  // 3. SHONE's single sign-on into this dashboard (a sign-in token from SHONE, tried in a separate in-memory sign-in)
+  cpCheck('sso', 'SHONE single sign-on into the Production Timesheet', 'wait');
+  if(!shoneIn) cpCheck('sso', 'SHONE single sign-on into the Production Timesheet', 'skip', 'not checked - SHONE did not accept the new password');
+  else {
+    try{
+      const tok = await sApp.auth().currentUser.getIdToken(true);
+      const res = await cpCall(D.functionUrl('issueModuleToken'), tok, { moduleCode: 'TIMESHEET' });
+      const tApp = await cpApp('pt-pw-check', FIREBASE_CONFIG);
+      const cr = await tApp.auth().signInWithCustomToken(res.customToken);
+      const me = firebase.auth().currentUser;
+      if(cr && cr.user && me && cr.user.uid===me.uid) cpCheck('sso', 'SHONE single sign-on into the Production Timesheet', 'ok');
+      else cpCheck('sso', 'SHONE single sign-on into the Production Timesheet', 'bad', 'it signed in to another Production Timesheet login');
+      try{ await tApp.auth().signOut(); }catch(e){}
+    }catch(e){ cpCheck('sso', 'SHONE single sign-on into the Production Timesheet', e.noAnswer ? 'bad' : 'skip', e.noAnswer ? 'SHONE did not answer' : 'not checked - ' + String(e.message || e)); }
+  }
+  // 4. SHONE refuses the old password
+  cpCheck('sh_old', 'SHONE refuses the old password', 'wait');
+  try{ try{ await sApp.auth().signOut(); }catch(e){} await sApp.auth().signInWithEmailAndPassword(email, oldPw); cpCheck('sh_old', 'SHONE refuses the old password', 'bad', 'the old password still opens SHONE - tell the SHONE Admin'); }
+  catch(e){ const r = cpSignInError(e); cpCheck('sh_old', 'SHONE refuses the old password', r==='refused' ? 'ok' : 'skip', r==='refused' ? '' : 'not checked - ' + r); }
+  // 5. this dashboard refuses the old password (a separate in-memory sign-in - this window stays signed in)
+  cpCheck('pt_old', 'Production Timesheet refuses the old password', 'wait');
+  try{ const tApp = await cpApp('pt-pw-check', FIREBASE_CONFIG); try{ await tApp.auth().signOut(); }catch(e){} await tApp.auth().signInWithEmailAndPassword(email, oldPw); cpCheck('pt_old', 'Production Timesheet refuses the old password', 'bad', 'the old password still opens the Production Timesheet - tell the SHONE Admin'); }
+  catch(e){ const r = cpSignInError(e); cpCheck('pt_old', 'Production Timesheet refuses the old password', r==='refused' ? 'ok' : 'skip', r==='refused' ? '' : 'not checked - ' + r); }
+  await cpDrop('shone-pw'); await cpDrop('pt-pw-check');
+  const bad = document.querySelectorAll('#cpChecks .cp-ck.bad').length;
+  cpMsg(bad ? '✅ Password changed in SHONE and the Production Timesheet - but ' + bad + ' check(s) did not pass (see below). Tell the SHONE Admin.'
+            : '✅ Password changed. SHONE and the Production Timesheet now use the new password. Your other open SHONE windows and other devices are signed out - sign in there with the new password.', bad ? 'warn' : 'ok');
+}
+
 /* ---------- inactivity session expiry ---------- */
 /* v5.23: when this dashboard runs INSIDE SHONE, SHONE owns the session — the 30-minute inactivity sign-out is off
    (Director's decision, 17-Sep-2026). Opened directly (standalone), the timer works exactly as before. */
@@ -1437,10 +1642,18 @@ function renderShell(innerHtml, title, sub){
           <button class="nav-toggle" onclick="document.body.classList.toggle('nav-open')" title="Menu">☰</button>
           <div style="min-width:0;"><h1>${title}</h1></div>
           <div class="who">
-            <div style="text-align:right">
+            ${canChangePw() ? `<div class="pf-wrap">
+              <button type="button" class="pf-btn" id="pfBtn" onclick="pfToggle(event)" aria-haspopup="menu" aria-expanded="false" aria-controls="pfMenu" title="Profile menu">
+                <span><span class="name">${cpEsc(SESSION.name)}</span><span class="role">Administrator · all data</span></span><span class="pf-caret" aria-hidden="true">▾</span>
+              </button>
+              <div class="pf-menu" id="pfMenu" role="menu" hidden>
+                <button type="button" role="menuitem" onclick="pfClose();openChangePassword()">🔑 Change password</button>
+                <button type="button" role="menuitem" onclick="pfClose();logout()">↪ Sign out</button>
+              </div>
+            </div>` : `<div style="text-align:right">
               <div class="name">${SESSION.name}</div>
               <div class="role">${isAdmin()?'Administrator · all data':(deptName(SESSION.departmentId)+' · scope: '+(SESSION.scope||'own'))}</div>
-            </div>
+            </div>`}
             <button class="logout-btn" onclick="logout()">Sign out</button>
           </div>
         </div>
@@ -4040,6 +4253,30 @@ html[data-theme=dark]{
 .logout-btn{background:transparent;border:1.5px solid rgba(255,255,255,.55);border-radius:var(--sh-r-sm);min-height:32px;padding:0 12px;font-family:inherit}
 .logout-btn:hover{background:rgba(255,255,255,.14);border-color:#fff}
 .nav-toggle{background:var(--sh-dark-2);border-color:var(--sh-dark-3);border-radius:var(--sh-r-sm)}
+/* v5.34: the Admin's profile menu (Change password) and the Change password window */
+.pf-wrap{position:relative}
+.pf-btn{display:flex;align-items:center;gap:8px;background:transparent;border:1.5px solid transparent;border-radius:var(--sh-r-sm,8px);color:inherit;cursor:pointer;padding:3px 8px;font-family:inherit;text-align:right;min-height:36px;max-width:100%}
+.pf-btn:hover,.pf-btn[aria-expanded="true"]{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35)}
+.pf-btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.pf-btn .name,.pf-btn .role{display:block}
+.pf-caret{font-size:11px;opacity:.85}
+.pf-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:210px;background:#fff;color:#14303a;border:1px solid #d5e3e0;border-radius:10px;box-shadow:0 10px 28px rgba(8,24,30,.28);padding:6px;z-index:60;display:flex;flex-direction:column;gap:2px}
+.pf-menu[hidden]{display:none}
+.pf-menu button{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:transparent;border:0;border-radius:8px;padding:9px 10px;font:inherit;font-size:13px;font-weight:700;color:#14303a;cursor:pointer;min-height:38px}
+.pf-menu button:hover,.pf-menu button:focus-visible{background:#e8f6f3;outline:none}
+.cp-modal{max-width:460px}
+.cp-who{font-size:12.5px;color:#4d6670;margin:-6px 0 14px;overflow-wrap:anywhere}
+.cp-rule{font-size:12px;color:#4d6670;margin:-2px 0 10px}
+.cp-msg{font-size:13px;line-height:1.45;border-radius:8px}
+.cp-msg.err,.cp-msg.ok,.cp-msg.info,.cp-msg.warn{padding:9px 12px;margin-top:6px}
+.cp-msg.err{background:#fdecec;color:#9b1c1c}
+.cp-msg.ok{background:#e6f6ef;color:#14532d}
+.cp-msg.info{background:#eef6f8;color:#164e63}
+.cp-msg.warn{background:#fff6e5;color:#7a5a00}
+.cp-checks{list-style:none;margin:10px 0 0;padding:0;font-size:12.5px;display:grid;gap:4px}
+.cp-checks[hidden]{display:none}
+.cp-ck.bad{color:#9b1c1c;font-weight:700}
+@media (max-width:600px){ .pf-btn .role{display:none} .pf-menu{min-width:190px} }
 
 /* ── pages use the whole width; cards and KPI tiles in the SHONE style ─────────────────────────────────────────────────── */
 .content{padding:var(--sh-pad) var(--sh-pad) 40px}
